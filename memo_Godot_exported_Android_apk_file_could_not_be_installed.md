@@ -61,7 +61,7 @@ Successfully completed signing build.
 Godot uses apksingner in Android SDK build-tools 28.0.3 which is the oldest version in my environment. There is version 30.0.3 of build-tools that [the document mentioned](https://docs.godotengine.org/en/stable/tutorials/export/exporting_for_android.html) but it is not used.
 
 apksinger of 28.0.3 doesn't exit with error code.
-This behavior was fixed in build-tools 30.0.0.
+This behavior was fixed as of build-tools 30.0.0.
 As a test, after replacing apksigner.bat of 28.0.3 with one of 30.0.0,
 Godot showed error dialogs.
 
