@@ -63,7 +63,12 @@ Godot uses apksingner in Android SDK build-tools 28.0.3 which is the oldest vers
 apksinger of 28.0.3 doesn't exit with error code.
 This behavior was fixed as of build-tools 30.0.0.
 As a test, after replacing apksigner.bat of 28.0.3 with one of 30.0.0,
-Godot showed error dialogs.
+Godot showed error dialogs like following.
+
+![error dialog1](https://user-images.githubusercontent.com/58840595/152630724-5f39ef9b-d48f-4d91-a220-ec06a88c0a4f.png)
+
+![error dialog2](https://user-images.githubusercontent.com/58840595/152630728-0436c3c6-0e07-43a9-bdb0-5d304bb60e31.png)
+
 
 Apksigner of 28.0.3 uses JDK 1.8 and doesn't work if JDK is 11.
 This version of apksigner uses find_java64.exe to find JDK.
