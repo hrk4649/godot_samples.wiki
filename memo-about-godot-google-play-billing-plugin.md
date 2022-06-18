@@ -9,7 +9,7 @@ Following things were found when trying the sample code.
 
 - In the exported app from the sample project, 'query_purchases_response' signal didn't work.
     - It meant that 'query purchase' process did't have its result.
-    - Since 'acknowlegePurchase' process didn't execute, which had to be executed after the signal, the app was in the status that it could wrongly buy non-consumable items many times.
+    - Since 'acknowlegePurchase' process didn't execute, which had to be executed to confirm the payment after the signal, the app was in the status that it could wrongly buy non-consumable items many times.
     - Querying sku details, purchasing an item and consuming an item worked but querying purchases didn't.
     - Following log appeared in Android Emulator's log.
         ``` 2022-06-17 18:32:36.619 10198-10251/okinawa.flat_e.in_app_purchases E/godot: ERROR: In Object of type 'JNISingleton': Attempt to connect nonexistent signal 'query_purchases_response' to method 'Control._on_query_purchases_response'. ```
