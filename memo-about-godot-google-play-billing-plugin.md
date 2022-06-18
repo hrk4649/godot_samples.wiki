@@ -17,6 +17,14 @@ Following things were found when trying the sample code.
     - the app crashed when replacing only aar file.
 - The app's billing process worked on not only a device the app installed via Google play but also an Android emulator after that the app registered into Google play console and in-app-item were configured.
 
+Environment:
+- Godot 3.4.4
+- godot-google-play-billing plugin ```GodotGooglePlayBilling.X.X.X.release.aar``` and ```GodotGooglePlayBilling.gdap```
+    - 1.0.1: downloaded, didn't work
+    - 1.1.2: built from the source code, worked
+
+
+
 Reference:
 
 - [GodotGooglePlayBilling not working https://godotengine.org/qa/84232/godotgoogleplaybilling-not-working](https://godotengine.org/qa/84232/godotgoogleplaybilling-not-working)
